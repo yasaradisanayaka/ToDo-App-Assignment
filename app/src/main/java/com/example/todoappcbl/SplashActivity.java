@@ -13,7 +13,7 @@ import com.example.todoappcbl.repository.UserRepository;
 public class SplashActivity extends AppCompatActivity {
 
     // Splash screen display time in milliseconds
-    private static final int SPLASH_DISPLAY_TIME = 2000;
+    private static final int SPLASH_DISPLAY_TIME = 1000;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
