@@ -7,6 +7,12 @@ import com.example.todoappcbl.util.SharedPreferencesHelper;
 
 import java.util.List;
 
+/*
+* Handles user registration, login, logout.
+Checks if username is taken.
+Stores current logged-in user.
+* */
+
 /**
  * Repository class to handle user authentication operations
  */

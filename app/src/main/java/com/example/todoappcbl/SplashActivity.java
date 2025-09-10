@@ -10,6 +10,14 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.example.todoappcbl.auth.LoginActivity;
 import com.example.todoappcbl.repository.UserRepository;
 
+/*
+* Shows splash screen for 2 seconds.
+Checks if a user is already logged in using UserRepository.
+If logged in → opens MainActivity.
+If not logged in → opens LoginActivity.
+Role: Entry point of the app, decides where to navigate.
+* */
+
 public class SplashActivity extends AppCompatActivity {
 
     // Splash screen display time in milliseconds

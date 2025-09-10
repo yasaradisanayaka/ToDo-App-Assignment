@@ -6,6 +6,11 @@ import java.util.Date;
 import java.util.List;
 import java.util.UUID;
 
+/*
+* Represents a task with:
+id, title, description, dueDate, completed, username, tags, priority, createdAt.
+* */
+
 /**
  * Todo model class to represent a todo item
  */

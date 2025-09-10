@@ -27,6 +27,14 @@ import java.util.List;
 import java.util.Locale;
 import java.util.UUID;
 
+/*
+* Screen for adding or editing a todo.
+Fields: title, description, due date, tags, completed checkbox.
+Uses ChipGroup for tags and DatePickerDialog for due date.
+Saves data via TodoRepository.
+Role: Manages individual task details.
+* */
+
 public class TodoDetailActivity extends AppCompatActivity {
 
     public static final String EXTRA_TODO_ID = "todo_id";

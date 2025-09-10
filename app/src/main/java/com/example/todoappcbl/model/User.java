@@ -2,6 +2,10 @@ package com.example.todoappcbl.model;
 
 import java.io.Serializable;
 
+/*
+* Represents a user with: username, password, email
+* */
+
 /**
  * User model class to represent user data for authentication
  */

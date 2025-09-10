@@ -12,6 +12,13 @@ import java.util.Date;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/*
+* CRUD operations for todos.
+Filtering (completed, active, by tag, by date).
+Sorting by due date.
+Works per user (tasks linked to username).
+* */
+
 /**
  * Repository class to handle todo operations
  */

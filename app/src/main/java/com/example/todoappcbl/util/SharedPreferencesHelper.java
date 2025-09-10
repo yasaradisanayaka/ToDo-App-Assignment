@@ -13,6 +13,11 @@ import java.util.List;
 import com.example.todoappcbl.model.Todo;
 import com.example.todoappcbl.model.User;
 
+/*
+* Stores users, current user, todos using SharedPreferences.
+Uses Gson to serialize objects (convert to JSON).
+* */
+
 /**
  * Helper class to manage SharedPreferences operations for user data
  */

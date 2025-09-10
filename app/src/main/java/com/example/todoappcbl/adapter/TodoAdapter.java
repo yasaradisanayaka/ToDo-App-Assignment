@@ -22,6 +22,14 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
+/*
+* Binds todos to the RecyclerView in MainActivity.
+Handles click events:
+Open details on click.
+Mark complete/incomplete.
+Show options (Edit/Delete).
+Uses ChipGroup for tags and CheckBox for completion.
+* */
 public class TodoAdapter extends RecyclerView.Adapter<TodoAdapter.TodoViewHolder> {
 
     private List<Todo> todoList;

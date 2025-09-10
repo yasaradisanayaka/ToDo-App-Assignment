@@ -18,6 +18,18 @@ import com.example.todoappcbl.util.ValidationUtils;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 
+/*
+* Screen where new users can create accounts.
+Validates:
+Username not empty & not already taken.
+Email format valid.
+Password not empty.
+Confirm password matches.
+If registration successful → goes to MainActivity.
+If username already exists → shows error.
+Role: Handles user registration.
+* */
+
 public class RegisterActivity extends AppCompatActivity {
 
     private TextInputLayout tilUsername, tilEmail, tilPassword, tilConfirmPassword;

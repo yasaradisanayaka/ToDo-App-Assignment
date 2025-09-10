@@ -31,6 +31,20 @@ import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
 
+/*
+* Home screen after login.
+•
+Uses RecyclerView with TodoAdapter to display todos.
+Features:
+Add new todo (opens TodoDetailActivity).
+Show todos for logged-in user only.
+Filter todos (All, Completed, Active).
+Sort by due date.
+Logout option.
+Edit/Delete todos with a popup menu.
+Role: Central dashboard for managing tasks.
+* */
+
 public class MainActivity extends AppCompatActivity implements TodoAdapter.TodoItemListener {
 
     private RecyclerView todoRecyclerView;

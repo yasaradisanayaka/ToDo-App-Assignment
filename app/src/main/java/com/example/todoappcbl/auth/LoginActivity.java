@@ -17,6 +17,17 @@ import com.example.todoappcbl.util.ValidationUtils;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 
+/*
+* Screen where existing users can log in.
+Uses:
+ValidationUtils → validate inputs.
+UserRepository → check credentials and login.
+If login is successful → goes to MainActivity.
+If not → shows error.
+Has a link to go to RegisterActivity.
+Role: Handles authentication (login).
+* */
+
 public class LoginActivity extends AppCompatActivity {
 
     private TextInputLayout tilUsername, tilPassword;

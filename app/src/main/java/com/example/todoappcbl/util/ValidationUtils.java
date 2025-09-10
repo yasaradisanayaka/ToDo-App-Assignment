@@ -6,6 +6,10 @@ import android.util.Patterns;
 import com.example.todoappcbl.R;
 import com.example.todoappcbl.repository.UserRepository;
 
+/*
+* Validates username, email, password, confirm password.
+* */
+
 /**
  * Utility class for validating user inputs in authentication forms
  */
