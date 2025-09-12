@@ -12,7 +12,7 @@ id, title, description, dueDate, completed, username, tags, priority, createdAt.
 * */
 
 /**
- * Todo model class to represent a todo item
+ * Todo model class to represent a todo item to parse data using getters and setters
  */
 public class Todo implements Serializable {
     private String id;
