@@ -8,6 +8,9 @@ import com.example.todoappcbl.util.SharedPreferencesHelper;
 import java.util.List;
 
 /*
+
+Data layer: UserRepository manages user registration, login, and logout
+
 * Handles user registration, login, logout.
 Checks if username is taken.
 Stores current logged-in user.

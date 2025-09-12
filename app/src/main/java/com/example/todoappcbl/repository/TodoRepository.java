@@ -13,6 +13,9 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 /*
+
+TodoRepository manages CRUD operations, filtering, and sorting of tasks
+
 * CRUD operations for todos.
 Filtering (completed, active, by tag, by date).
 Sorting by due date.

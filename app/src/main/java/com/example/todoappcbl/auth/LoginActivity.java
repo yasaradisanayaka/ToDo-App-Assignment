@@ -18,6 +18,9 @@ import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 
 /*
+
+LoginActivity and RegisterActivity handle authentication
+
 * Screen where existing users can log in.
 Uses:
 ValidationUtils → validate inputs.

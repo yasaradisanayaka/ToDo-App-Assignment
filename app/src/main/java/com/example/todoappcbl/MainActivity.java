@@ -32,6 +32,9 @@ import java.util.Calendar;
 import java.util.List;
 
 /*
+
+MainActivity displays the list of todos
+
 * Home screen after login.
 •
 Uses RecyclerView with TodoAdapter to display todos.

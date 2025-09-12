@@ -3,6 +3,7 @@ package com.example.todoappcbl.model;
 import java.io.Serializable;
 
 /*
+Models like User and Todo define the structure of these objects
 * Represents a user with: username, password, email
 * */
 

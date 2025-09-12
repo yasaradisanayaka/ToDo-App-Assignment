@@ -23,6 +23,8 @@ import java.util.List;
 import java.util.Locale;
 
 /*
+binds each todo item to the list and
+            allows users to edit, delete, or mark tasks as complete
 * Binds todos to the RecyclerView in MainActivity.
 Handles click events:
 Open details on click.

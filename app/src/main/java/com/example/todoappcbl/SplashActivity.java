@@ -11,7 +11,11 @@ import com.example.todoappcbl.auth.LoginActivity;
 import com.example.todoappcbl.repository.UserRepository;
 
 /*
-* Shows splash screen for 2 seconds.
+
+Activities handle the UI and navigation—for example,
+SplashActivity shows the splash screen and checks if the user is logged in
+
+* Shows splash screen for 1 seconds.
 Checks if a user is already logged in using UserRepository.
 If logged in → opens MainActivity.
 If not logged in → opens LoginActivity.

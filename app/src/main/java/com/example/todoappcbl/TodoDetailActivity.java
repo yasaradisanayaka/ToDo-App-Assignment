@@ -28,6 +28,9 @@ import java.util.Locale;
 import java.util.UUID;
 
 /*
+
+TodoDetailActivity is used to add or edit a task
+
 * Screen for adding or editing a todo.
 Fields: title, description, due date, tags, completed checkbox.
 Uses ChipGroup for tags and DatePickerDialog for due date.

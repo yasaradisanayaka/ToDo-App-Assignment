@@ -14,6 +14,12 @@ import com.example.todoappcbl.model.Todo;
 import com.example.todoappcbl.model.User;
 
 /*
+SharedPreferencesHelper class that uses Gson to convert objects to JSON and persist them locally
+The app includes an authentication system where users can register and log in, which I implemented using SharedPreferences.
+Once logged in, each user can create, edit, and delete tasks. A task includes a title, description, due date, priority, and tags.
+Users can also mark tasks as completed or active, and filter or sort them—
+for example, by status or due date.
+
 * Stores users, current user, todos using SharedPreferences.
 Uses Gson to serialize objects (convert to JSON).
 * */

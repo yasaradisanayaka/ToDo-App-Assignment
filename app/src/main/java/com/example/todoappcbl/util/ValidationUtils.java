@@ -7,6 +7,8 @@ import com.example.todoappcbl.R;
 import com.example.todoappcbl.repository.UserRepository;
 
 /*
+ValidationUtils class to handle input validation,
+like checking email format and password matching
 * Validates username, email, password, confirm password.
 * */
 
